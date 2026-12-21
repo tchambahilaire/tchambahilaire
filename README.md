@@ -14,16 +14,20 @@
   </a>
 </p>
 
-<!-- ==================== BOUTONS RÉSEAUX + WHATSAPP ==================== -->
+<!-- ==================== BOUTONS RÉSEAUX + WHATSAPP + EMAIL + LINKEDIN ==================== -->
 <p>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://instagram.com"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://youtube.com"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hilaire-rodin-tchamba-a509843b9" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://wa.me/237673949481?text=Bonjour%20Hilaire%2C%20je%20viens%20de%20ton%20profil%20GitHub%20%F0%9F%91%8B" target="_blank">
     <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="https://github.com/tchambahilaire"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:tchamba.673949481.hilaire@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/tchambahilaire">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 <p>
@@ -40,9 +44,10 @@
 - 🤖 **Prompt engineering & AI** — learning AI agents, automation and modern developer workflows
 - 🚀 **Founder of [NovaLabsClan](https://github.com/NovaLabsClan)**, a community where developers, students and tech enthusiasts collaborate on real projects
 - 💼 **Building real-world projects** in web, mobile, networking and cybersecurity
-- 🎓 **Computer Science & Tech student** from **Cameroon 🇨🇲**
+- 🎓 **Computer Science & Tech student** from **Messamendongo, Cameroon 🇨🇲**
 - 🛡️ **Passionate about Cybersecurity, Linux, Networking & Open Source**
 - 🎤 **Community builder & collaborator** — hackathons, workshops and peer learning
+- 📫 **Reach me:** [tchamba.673949481.hilaire@gmail.com](mailto:tchamba.673949481.hilaire@gmail.com) • [LinkedIn](https://www.linkedin.com/in/hilaire-rodin-tchamba-a509843b9) • [WhatsApp](https://wa.me/237673949481)
 - ⚡ *“Code is the bridge between imagination and reality.”*
 
 ---
