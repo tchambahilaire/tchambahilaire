@@ -1,23 +1,20 @@
 <div align="center">
 
-# Hi, I'm Hilaire 👋
+<!-- ==================== BANNIÈRE HAUTE (SANS VERCEL) ==================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=190&section=header&text=Hi,%20I'm%20Hilaire&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=System%20%26%20Networks%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" alt="Header Banner" />
 
-### 🎓 System & Networks Student • 🛡️ Cybersecurity • 🚀 Founder of NovaLabsClan
-
-<!-- TEXTE ANIMÉ + TRADUCTION -->
+<!-- ==================== TEXTE ANIMÉ + BOUTON TRADUCTION ==================== -->
 <p>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0077FF&center=true&vCenter=true&width=550&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
   </a>
-</p>
-
-<p>
+  &nbsp;&nbsp;
   <a href="https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/tchambahilaire">
     <img src="https://img.shields.io/badge/🌐%20Traduire%20en%20Français-0077ff?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Traduire en Français" />
   </a>
 </p>
 
-<!-- BOUTONS CONTACT -->
+<!-- ==================== BOUTONS RÉSEAUX + WHATSAPP + EMAIL + LINKEDIN ==================== -->
 <p>
   <a href="https://www.linkedin.com/in/hilaire-rodin-tchamba-a509843b9" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -140,3 +137,7 @@
 ## 🌍 Vision
 
 I believe in building platforms where creators can thrive, developers can collaborate, opportunities are accessible, and technology is secure and impactful.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:00d4ff,100:0f172a&height=120&section=footer" width="100%" alt="Footer Banner" />
+</div>
