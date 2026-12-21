@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- ==================== BANNIÈRE HAUTE ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Networks%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=System%20%26%20Networks%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
 
 <!-- ==================== TEXTE ANIMÉ + BOUTON TRADUCTION ==================== -->
 <p>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0077FF&center=true&vCenter=true&width=600&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0077FF&center=true&vCenter=true&width=600&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+reliable+systems" alt="Typing SVG" />
   </a>
   &nbsp;&nbsp;
   <a href="https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/tchambahilaire">
@@ -40,12 +40,12 @@
 
 ## 🧠 About me
 
-- 🧑‍💻 **Full-stack developer & cybersecurity enthusiast** — building secure, scalable and innovative systems
+- 🎓 **Student in Systems & Networks Engineering** — from **Messamendongo, Cameroon 🇨🇲**
+- 🛡️ **Passionate about Cybersecurity, Linux, Networking & Open Source**
+- 🧑‍💻 **Full-stack developer & infrastructure enthusiast** — building secure, scalable and resilient systems
 - 🤖 **Prompt engineering & AI** — learning AI agents, automation and modern developer workflows
 - 🚀 **Founder of [NovaLabsClan](https://github.com/NovaLabsClan)**, a community where developers, students and tech enthusiasts collaborate on real projects
-- 💼 **Building real-world projects** in web, mobile, networking and cybersecurity
-- 🎓 **Computer Science & Tech student** from **Messamendongo, Cameroon 🇨🇲**
-- 🛡️ **Passionate about Cybersecurity, Linux, Networking & Open Source**
+- 💼 **Building real-world projects** in networking, system administration, cybersecurity and web
 - 🎤 **Community builder & collaborator** — hackathons, workshops and peer learning
 - 📫 **Reach me:** [tchamba.673949481.hilaire@gmail.com](mailto:tchamba.673949481.hilaire@gmail.com) • [LinkedIn](https://www.linkedin.com/in/hilaire-rodin-tchamba-a509843b9) • [WhatsApp](https://wa.me/237673949481)
 - ⚡ *“Code is the bridge between imagination and reality.”*
@@ -56,8 +56,8 @@
 
 - 🌐 Growing **NovaLabsClan**: projects, mentorship, open-source contributions and community
 - 🛡️ Cybersecurity labs & network infrastructure projects
+- 🌐 System administration, virtualization and network design
 - 🧠 AI tools and automation workflows
-- 💻 Full-stack applications & mobile solutions
 - 📚 Learning advanced security, cloud and DevOps
 
 ---
@@ -76,6 +76,18 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,flask,django,firebase,docker,flutter&perline=10" />
 </p>
 
+**Networks, cybersecurity & systems**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/KALI-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/WINDOWS%20SERVER-0078D4?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/CISCO-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/NETWORKING-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
 **3D, games & design**
 
 <p align="center">
@@ -90,16 +102,6 @@
   <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
   <img src="https://img.shields.io/badge/LEARNING-8a5cf6?style=flat-square" />
   <img src="https://img.shields.io/badge/MODEL%20TRAINING-444444?style=flat-square" />
-</p>
-
-**Networks, cybersecurity & systems**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/KALI-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/NETWORKING-0078D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
 **Tools**
@@ -125,9 +127,9 @@
       <p><img src="https://img.shields.io/badge/category-security-a855f7?style=flat-square" /></p>
     </td>
     <td width="33%" valign="top">
-      <h3>💻 Full-Stack Projects</h3>
-      <p>Web and mobile applications built with modern frameworks and clean architecture.</p>
-      <p><img src="https://img.shields.io/badge/stack-web%20%26%20mobile-0077ff?style=flat-square" /></p>
+      <h3>🌐 Networks & Systems</h3>
+      <p>Infrastructure, network design, system administration and server configuration projects.</p>
+      <p><img src="https://img.shields.io/badge/domain-infrastructure-0077ff?style=flat-square" /></p>
     </td>
   </tr>
 </table>
