@@ -1,17 +1,16 @@
-
 <div align="center">
 
 <!-- ==================== BANNIÈRE HAUTE ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Networks%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:00d4ff,60:7c3aed,100:f472b6&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Networks%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
 
 <!-- ==================== TEXTE ANIMÉ + BOUTON TRADUCTION ==================== -->
 <p>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0077FF&center=true&vCenter=true&width=600&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
   </a>
   &nbsp;&nbsp;
   <a href="https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/tchambahilaire">
-    <img src="https://img.shields.io/badge/🌐%20Traduire%20en%20Français-0077ff?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Traduire en Français" />
+    <img src="https://img.shields.io/badge/🌐%20Traduire%20en%20Français-7c3aed?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Traduire en Français" />
   </a>
 </p>
 
@@ -28,7 +27,7 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=tchambahilaire&label=Profile%20views&color=a855f7&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=tchambahilaire&label=Profile%20views&color=00d4ff&style=flat-square" />
 </p>
 
 </div>
@@ -81,11 +80,11 @@
 **AI**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-111111?style=flat-square" />
-  <img src="https://img.shields.io/badge/AGENT%20SKILLS-ff8a5b?style=flat-square" />
-  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/LEARNING-8a5cf6?style=flat-square" />
-  <img src="https://img.shields.io/badge/MODEL%20TRAINING-444444?style=flat-square" />
+  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-00d4ff?style=flat-square&logoColor=0f172a" />
+  <img src="https://img.shields.io/badge/AGENT%20SKILLS-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-f472b6?style=flat-square" />
+  <img src="https://img.shields.io/badge/LEARNING-00d4ff?style=flat-square" />
+  <img src="https://img.shields.io/badge/MODEL%20TRAINING-7c3aed?style=flat-square" />
 </p>
 
 **Networks, cybersecurity & systems**
@@ -93,8 +92,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/KALI-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/NETWORKING-0078D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/NETWORKING-00d4ff?style=flat-square" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-7c3aed?style=flat-square" />
   <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
@@ -118,12 +117,12 @@
     <td width="33%" valign="top">
       <h3>🛡️ Cybersecurity Lab</h3>
       <p>Hands-on labs, network security experiments and penetration testing practice.</p>
-      <p><img src="https://img.shields.io/badge/category-security-a855f7?style=flat-square" /></p>
+      <p><img src="https://img.shields.io/badge/category-security-7c3aed?style=flat-square" /></p>
     </td>
     <td width="33%" valign="top">
       <h3>💻 Full-Stack Projects</h3>
       <p>Web and mobile applications built with modern frameworks and clean architecture.</p>
-      <p><img src="https://img.shields.io/badge/stack-web%20%26%20mobile-0077ff?style=flat-square" /></p>
+      <p><img src="https://img.shields.io/badge/stack-web%20%26%20mobile-f472b6?style=flat-square" /></p>
     </td>
   </tr>
 </table>
@@ -135,5 +134,5 @@
 I believe in building platforms where creators can thrive, developers can collaborate, opportunities are accessible, and technology is secure and impactful.
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:00d4ff,100:0f172a&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:7c3aed,100:0f172a&height=120&section=footer" width="100%" />
 </div>
