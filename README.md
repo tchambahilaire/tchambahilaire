@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- ==================== BANNIÈRE HAUTE ==================== -->
@@ -11,10 +10,13 @@
   </a>
 </p>
 
-<!-- ==================== BOUTON TRADUCTION ==================== -->
+<!-- ==================== BOUTONS LANGUE FR / EN ==================== -->
 <p>
+  <a href="https://github.com/tchambahilaire">
+    <img src="https://img.shields.io/badge/🇫🇷%20Français-0077ff?style=for-the-badge" alt="Français" />
+  </a>
   <a href="https://translate.google.com/translate?sl=fr&tl=en&u=https://github.com/tchambahilaire">
-    <img src="https://img.shields.io/badge/🌐%20Read%20in%20English-0077ff?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Read in English" />
+    <img src="https://img.shields.io/badge/🇬🇧%20English-a855f7?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English" />
   </a>
 </p>
 
