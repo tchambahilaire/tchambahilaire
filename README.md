@@ -11,11 +11,11 @@
 </p>
 
 <!-- ==================== BOUTONS LANGUE FR / EN ==================== -->
-<p>
-  <a href="https://github.com/tchambahilaire">
+<p align="center">
+  <a href="#-à-propos-de-moi">
     <img src="https://img.shields.io/badge/🇫🇷%20Français-0077ff?style=for-the-badge" alt="Français" />
   </a>
-  <a href="https://translate.google.com/translate?sl=fr&tl=en&u=https://github.com/tchambahilaire">
+  <a href="#-about-me">
     <img src="https://img.shields.io/badge/🇬🇧%20English-a855f7?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English" />
   </a>
 </p>
@@ -138,6 +138,107 @@
 ## 🌍 Vision
 
 I believe in building platforms where creators can thrive, developers can collaborate, opportunities are accessible, and technology is secure and impactful.
+
+---
+
+## 🇫🇷 À propos de moi
+
+- 🧑‍💻 **Développeur full-stack & passionné de cybersécurité** — je construis des systèmes sécurisés, évolutifs et innovants
+- 🤖 **Prompt engineering & IA** — j'apprends les agents IA, l'automatisation et les workflows modernes
+- 🚀 **Fondateur de [NovaLabsClan](https://github.com/NovaLabsClan)**, une communauté où développeurs, étudiants et passionnés collaborent sur de vrais projets
+- 💼 **Je construis des projets réels** en web, mobile, réseaux et cybersécurité
+- 🎓 **Étudiant en informatique & tech** du **Cameroun 🇨🇲**
+- 🛡️ **Passionné par la cybersécurité, Linux, les réseaux & l'open source**
+- 🎤 **Bâtisseur de communauté & collaborateur** — hackathons, ateliers et apprentissage entre pairs
+- ⚡ *« Le code est le pont entre l'imagination et la réalité. »*
+
+---
+
+## 🇫🇷 En cours de développement
+
+- 🌐 Développer **NovaLabsClan** : projets, mentorat, contributions open-source et communauté
+- 🛡️ Labs de cybersécurité & projets d'infrastructure réseau
+- 🧠 Outils IA et workflows d'automatisation
+- 💻 Applications full-stack & solutions mobiles
+- 📚 Apprentissage de la sécurité avancée, du cloud et du DevOps
+
+---
+
+## 🇫🇷 Stack technique
+
+**Langages**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,cs,html,css&perline=9" />
+</p>
+
+**Frameworks & plateformes**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,flask,django,firebase,docker,flutter&perline=10" />
+</p>
+
+**3D, jeux & design**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=blender,unity,unreal,figma,ai,ps&perline=6" />
+</p>
+
+**IA**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/AGENT%20SKILLS-ff8a5b?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/LEARNING-8a5cf6?style=flat-square" />
+  <img src="https://img.shields.io/badge/MODEL%20TRAINING-444444?style=flat-square" />
+</p>
+
+**Réseaux, cybersécurité & systèmes**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/KALI-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/NETWORKING-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+**Outils**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,postman,nginx,bash&perline=8" />
+</p>
+
+---
+
+## 🇫🇷 Projets phares
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🚀 NovaLabsClan</h3>
+      <p>Écosystème communautaire pour développeurs et passionnés de tech : projets open-source, collaboration, mentorat et apprentissage.</p>
+      <p><img src="https://img.shields.io/badge/status-active-00d4ff?style=flat-square" /></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛡️ Laboratoire Cybersécurité</h3>
+      <p>Labs pratiques, expériences de sécurité réseau et pratique du pentesting.</p>
+      <p><img src="https://img.shields.io/badge/category-security-a855f7?style=flat-square" /></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>💻 Projets Full-Stack</h3>
+      <p>Applications web et mobiles construites avec des frameworks modernes et une architecture propre.</p>
+      <p><img src="https://img.shields.io/badge/stack-web%20%26%20mobile-0077ff?style=flat-square" /></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🇫🇷 Vision
+
+Je crois en la création de plateformes où les créateurs peuvent s'épanouir, les développeurs collaborer, les opportunités être accessibles, et la technologie être sûre et impactante.
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:00d4ff,100:0f172a&height=120&section=footer" width="100%" />
