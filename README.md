@@ -1,33 +1,35 @@
 <div align="center">
 
 <!-- ==================== BANNIÈRE HAUTE ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=System%20%26%20Networks%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Networks%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
 
-<!-- ==================== TEXTE ANIMÉ + BOUTON TRADUCTION ==================== -->
+<!-- ==================== TEXTE ANIMÉ EN DIRECT ==================== -->
 <p>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0077FF&center=true&vCenter=true&width=600&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
   </a>
-  &nbsp;&nbsp;
-  <a href="https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/tchambahilaire">
-    <img src="https://img.shields.io/badge/🌐%20Traduire%20en%20Français-0077ff?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Traduire en Français" />
+</p>
+
+<!-- ==================== BOUTONS LANGUE FR / EN ==================== -->
+<p>
+  <a href="https://github.com/tchambahilaire">
+    <img src="https://img.shields.io/badge/🇫🇷%20Français-0077ff?style=for-the-badge" alt="Français" />
+  </a>
+  <a href="https://translate.google.com/translate?sl=fr&tl=en&u=https://github.com/tchambahilaire">
+    <img src="https://img.shields.io/badge/🇬🇧%20English-a855f7?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English" />
   </a>
 </p>
 
-<!-- ==================== BOUTONS RÉSEAUX + WHATSAPP + EMAIL + LINKEDIN ==================== -->
+<!-- ==================== BOUTONS RÉSEAUX + WHATSAPP ==================== -->
 <p>
-  <a href="https://www.linkedin.com/in/hilaire-rodin-tchamba-a509843b9" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://instagram.com"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://youtube.com"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://wa.me/237673949481?text=Bonjour%20Hilaire%2C%20je%20viens%20de%20ton%20profil%20GitHub%20%F0%9F%91%8B" target="_blank">
     <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="mailto:tchamba.673949481.hilaire@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/tchambahilaire">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://github.com/tchambahilaire"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p>
@@ -44,10 +46,9 @@
 - 🤖 **Prompt engineering & AI** — learning AI agents, automation and modern developer workflows
 - 🚀 **Founder of [NovaLabsClan](https://github.com/NovaLabsClan)**, a community where developers, students and tech enthusiasts collaborate on real projects
 - 💼 **Building real-world projects** in web, mobile, networking and cybersecurity
-- 🎓 **Student in Systems & Networks** from **Messamendongo, Cameroon 🇨🇲**
+- 🎓 **Computer Science & Tech student** from **Cameroon 🇨🇲**
 - 🛡️ **Passionate about Cybersecurity, Linux, Networking & Open Source**
 - 🎤 **Community builder & collaborator** — hackathons, workshops and peer learning
-- 📫 **Reach me:** [tchamba.673949481.hilaire@gmail.com](mailto:tchamba.673949481.hilaire@gmail.com) • [LinkedIn](https://www.linkedin.com/in/hilaire-rodin-tchamba-a509843b9) • [WhatsApp](https://wa.me/237673949481)
 - ⚡ *“Code is the bridge between imagination and reality.”*
 
 ---
