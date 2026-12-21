@@ -1,7 +1,8 @@
+
 <div align="center">
 
-<!-- ==================== BANNIÈRE HAUTE (SANS VERCEL) ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=190&section=header&text=Hi,%20I'm%20Hilaire&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=System%20%26%20Networks%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" alt="Header Banner" />
+<!-- ==================== BANNIÈRE HAUTE (LIEN FIABLE) ==================== -->
+<img src="https://github.com/tchambahilaire/tchambahilaire/blob/main/banner.png?raw=true" alt="Banner" width="100%" />
 
 <!-- ==================== TEXTE ANIMÉ + BOUTON TRADUCTION ==================== -->
 <p>
@@ -139,5 +140,5 @@
 I believe in building platforms where creators can thrive, developers can collaborate, opportunities are accessible, and technology is secure and impactful.
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:00d4ff,100:0f172a&height=120&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://github.com/tchambahilaire/tchambahilaire/blob/main/footer.png?raw=true" alt="Footer" width="100%" />
 </div>
