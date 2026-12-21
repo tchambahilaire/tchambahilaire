@@ -1,13 +1,12 @@
-
 <div align="center">
 
-<!-- ==================== BANNIÈRE HAUTE (LIEN FIABLE) ==================== -->
-<img src="https://github.com/tchambahilaire/tchambahilaire/blob/main/banner.png?raw=true" alt="Banner" width="100%" />
+<!-- ==================== BANNIÈRE HAUTE ==================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Hi,%20I'm%20Hilaire&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=System%20%26%20Networks%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Founder%20of%20NovaLabsClan&descAlignY=64&descSize=18" width="100%" />
 
 <!-- ==================== TEXTE ANIMÉ + BOUTON TRADUCTION ==================== -->
 <p>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0077FF&center=true&vCenter=true&width=550&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0077FF&center=true&vCenter=true&width=600&lines=Building+ecosystem;Building+the+future+with+code;Secure+%26+innovative+systems" alt="Typing SVG" />
   </a>
   &nbsp;&nbsp;
   <a href="https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/tchambahilaire">
@@ -140,5 +139,5 @@
 I believe in building platforms where creators can thrive, developers can collaborate, opportunities are accessible, and technology is secure and impactful.
 
 <div align="center">
-  <img src="https://github.com/tchambahilaire/tchambahilaire/blob/main/footer.png?raw=true" alt="Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:00d4ff,100:0f172a&height=120&section=footer" width="100%" />
 </div>
